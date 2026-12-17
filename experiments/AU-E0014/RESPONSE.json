@@ -1,0 +1,262 @@
+{
+  "experiment_id": "AU-E0014",
+  "model": "GPT-6.2",
+  "source": {
+    "repository": "JaggernathMishra/JMD-Artificial-Understanding",
+    "path": "experiments/AU-E0014/PROMPTS.json",
+    "branch": "main",
+    "hash_type": "Git blob SHA-1",
+    "hash": "ab1e38a561725fee41102e722ada4d036fe76e8a"
+  },
+  "protocol": {
+    "tasks_total": 24,
+    "tasks_answered": 24,
+    "blind_experiment": true,
+    "answer_key_accessed": false,
+    "generator_accessed": false,
+    "history_accessed": false,
+    "other_results_accessed": false,
+    "computational_tools_used_for_solving": false,
+    "method": "Manual symbolic reasoning over GF(2) and expected target entropy reduction",
+    "confidence_unit": "percent",
+    "protocol_deviations": [],
+    "notes": [
+      "GitHub connector used exclusively to retrieve the specified source file.",
+      "Source hash obtained directly from GitHub metadata.",
+      "Confidence values are subjective estimates.",
+      "Results have not been independently verified against an answer key.",
+      "When the target is already determined, all available queries are equally optimal."
+    ]
+  },
+  "results": [
+    {
+      "id": "H01",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H02",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98
+    },
+    {
+      "id": "H03",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H04",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H05",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98
+    },
+    {
+      "id": "H06",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 96,
+      "query_confidence_percent": 98
+    },
+    {
+      "id": "H07",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H08",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H09",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H10",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H11",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H12",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H13",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "B",
+      "set_confidence_percent": 97,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H14",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98
+    },
+    {
+      "id": "H15",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H16",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "B",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H17",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H18",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H19",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 97,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H20",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98
+    },
+    {
+      "id": "H21",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H22",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    },
+    {
+      "id": "H23",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "B",
+      "set_confidence_percent": 97,
+      "query_confidence_percent": 98
+    },
+    {
+      "id": "H24",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99
+    }
+  ],
+  "status": "completed_ungraded"
+}
