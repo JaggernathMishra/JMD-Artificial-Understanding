@@ -15,3 +15,6 @@ AU-E0005 předregistrace 86c7a8c626106762aa5dfbc1cc80b1bf3b28c84c. JS 384 trajek
 
 # Cyklus 006
 Předregistrace c72b75c9e76c5a7a54985c381a4272227174d3c1. JS přesné větvení, průměr konfliktu 3.1111 vs 2.6667, žádné falešné konflikty. Rozšíření 16/32 chybných vážených predikcí u obou. Kritéria splněna; náprava nespolehlivá. Další AU-E0007 reprodukce a šum. Drive nepoužit.
+
+# Cyklus 007
+Předregistrace e22a9c0aba37f8f005472761e95bc27e5199afb3. Python 3.13.5 reprodukce časování, šum zvyšuje falešné konflikty. Viz RESULT.md. Další AU-E0008. Drive nepoužit.
