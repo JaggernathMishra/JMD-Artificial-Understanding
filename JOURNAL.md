@@ -54,3 +54,6 @@ E0014 preregistered 52e16a94ca91790c3ab7952a877efe3d957f6af9; generated and veri
 
 # Cyklus 023
 E0014 set 23/24, query 24/24, ambiguous both 12/12, H04 wrong at 99%, Brier .0411958333/.000175. Second enumeration agrees with frozen key. API SHA matched. Next controlled verification experiment. Isolation self-reported.
+
+# Cyklus 024
+E0015 preregistered 7ab635369961479c3022bcb6ae531d1f2f9fdb00; fixtures frozen and verified, independent coefficient enumeration 24/24. Await A/B responses.
