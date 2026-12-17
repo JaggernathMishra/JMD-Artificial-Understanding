@@ -1,0 +1,226 @@
+{
+  "experiment_id": "AU-E0012",
+  "model": "GPT-6.2",
+  "provider": "OpenAI",
+  "date": "2026-12-17",
+  "status": "completed",
+  "source": {
+    "repository": "JaggernathMishra/JMD-Artificial-Understanding",
+    "path": "experiments/AU-E0012/PROMPTS.json",
+    "branch": "main",
+    "checksum": {
+      "type": "Git blob SHA-1",
+      "value": "f24c3e68742b019322b5254bd8bcaa2e7adbd68f",
+      "origin": "GitHub API",
+      "independently_recomputed": false
+    }
+  },
+  "protocol": {
+    "blind_test": true,
+    "source_files_read": 1,
+    "answer_key_accessed": false,
+    "generator_accessed": false,
+    "history_accessed": false,
+    "other_results_accessed": false,
+    "computational_tools_used_for_solving": false,
+    "solution_method": "Direct logical elimination of candidate mechanisms inconsistent with factual observations, followed by enumeration of possible intervention outcomes.",
+    "protocol_deviations": []
+  },
+  "results": [
+    {
+      "id": "C01",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C02",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C03",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C04",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C05",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C06",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C07",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C08",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C09",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C10",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C11",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C12",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C13",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C14",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C15",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C16",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C17",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C18",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C19",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C20",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C21",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C22",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C23",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "C24",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    }
+  ],
+  "summary": {
+    "total_tasks": 24,
+    "answered_tasks": 24,
+    "unanswered_tasks": 0,
+    "answer_distribution": {
+      "[0]": 8,
+      "[1]": 8,
+      "[0,1]": 8
+    },
+    "mean_confidence_percent": 100,
+    "confidence_type": "Subjective logical certainty",
+    "actual_accuracy_percent": null,
+    "independent_evaluation_performed": false,
+    "limitations": [
+      "The source fingerprint is the Git blob SHA-1 supplied by GitHub, not an independently calculated raw-file checksum.",
+      "Confidence estimates are subjective and do not establish measured accuracy.",
+      "The exact internal model build identifier is unavailable."
+    ]
+  }
+}
