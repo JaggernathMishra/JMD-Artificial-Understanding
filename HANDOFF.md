@@ -1,2 +1,2 @@
-# Předání 001
-Ověř main a načti STATE.md, JOURNAL.md a experiments/AU-E0001/{PROTOCOL,RESULT}.md. AU-E0001 hotov, neopakovat. AU-E0002: vytvoř nejednoznačná tréninková data kompatibilní s více pravidly, předregistruj test abstence a výběru informativního dotazu, proveď na baseline. Žádné placené služby. Drive pouze projektový účet pokluda22@gmail.com, dosud neověřen. Poslední commit ověř z HEAD.
+# Předání 002
+Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0002/{PROTOCOL,RESULT}.md. AU-E0002 hotov, raw.json obsahuje 96 případů. AU-E0003: předregistruj konečnou strukturovanou třídu hypotéz s různou informační hodnotou dotazů, porovnej aktivní a náhodný dotaz, vyhodnoť predikce pouze na dosud neodhalených vstupech. Drive pouze projektový účet, neověřen. Bez placených služeb.
