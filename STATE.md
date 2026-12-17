@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-E0010 and E0011 24/24 each. E0012 frozen 24 tasks, 8 each null/effect/both, oracle 24/24, first consistent 16/24, always both 8/24. Await isolated response. Survivor-count shortcut documented. Drive unused.
+E0010–E0012 each 24/24 (72/72 total); E0012 null/effect/both 8/8 each, false certainty 0, Brier 0, API blob SHA matched. GPT-6.2 self-reported for E0011–12, E0010 unknown. Isolation unverified. Ceiling effect and survivor-count shortcut. Next E0013 equal surviving candidate counts across classes, stronger controls. Drive unused.
