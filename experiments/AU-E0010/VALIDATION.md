@@ -1,0 +1,2 @@
+# Fixture validation
+24 tasks, 12 per type. Oracle cross-check via expanded affine formula: true. Nearest-example baseline 0/24. Test inputs 3..10; demonstrations 0..2. Both types reduce to affine arithmetic; counterfactual is explicit parameter substitution, not general causal reasoning. No model tested. Keys visible to current session; separate isolated session required.
