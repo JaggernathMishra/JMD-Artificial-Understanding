@@ -1,2 +1,2 @@
-# Předání 013
-E0010 čeká na odpovědi oddělené relace. AU-A003 skutečně ověřil dílčí numerické výsledky E0001/E0007; časování a původní hashe neověřeny, A001/A002 tvrzení o běhu nedoložena. Další krok získat izolované odpovědi nebo navrhnout nový test s odděleným hodnocením. Drive nepoužit.
+# Předání 014
+Read STATE.md and experiments/AU-E0010/RESULT.md. E0010 scored, no errors. Next preregister E0011 with paired factual/interventional questions, pre-intervention examples only, strong affine extrapolation baseline and oracle; avoid ceiling effect. Freeze prompts and keys before separate chat. Model identity unknown for E0010. Do not claim verified isolation. Drive unused.
