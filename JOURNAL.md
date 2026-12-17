@@ -1,0 +1,2 @@
+# 2026-12-17 / cyklus 001
+Načteny zdroje 00–03. GitHub metadata private, pull/push true, výchozí main, velikost 0. Předregistrace AU-E0001 commit beee3c34f35e2d5c2a1ad4519127ca5131f91690. Python experiment proveden, viz RESULT.md. Rozhodnutí: nejprve validovat měřicí metody na baseline, nikoli tvrdit porozumění LLM.
