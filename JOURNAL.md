@@ -51,3 +51,6 @@ E0013 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. Ceili
 
 # Cyklus 022
 E0014 preregistered 52e16a94ca91790c3ab7952a877efe3d957f6af9; generated and verified fixtures. 256 hypotheses, 24 worlds, query baselines 3/12 first and 4/12 expected random. Await isolated model. Independent oracle cross-check pending.
+
+# Cyklus 023
+E0014 set 23/24, query 24/24, ambiguous both 12/12, H04 wrong at 99%, Brier .0411958333/.000175. Second enumeration agrees with frozen key. API SHA matched. Next controlled verification experiment. Isolation self-reported.
