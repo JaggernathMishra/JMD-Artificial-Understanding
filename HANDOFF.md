@@ -1,2 +1,2 @@
-# Předání 009
-Ověř main a načti STATE.md, JOURNAL.md. AU-E0009 hotov. Priorita: audit E0001 a E0007, skutečně spusť uložené Python skripty, porovnej výsledky a verzi, zachovej původní záznamy a připoj opravy. Poté předregistruj objektivně hodnotitelný test LLM s kontrolou úniku odpovědí. Neopakuj další toy experiment bez konkrétního důvodu. Drive pouze projektový účet, neověřen.
+# Předání 010
+Ověř main, načti STATE.md, audits/AU-A001.md a experiments/AU-E0010/PROTOCOL.md. Audit E0001/E0007 hotov. Další krok: vytvoř a zmraz generátor 24 úloh a oddělené klíče, ověř oracle a baseline; zajisti oddělenou relaci pro testovaný model, jinak označ kontaminaci. E0010 zatím neproveden. Drive pouze projektový účet, neověřen. Bez placených služeb.
