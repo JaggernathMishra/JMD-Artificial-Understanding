@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0010 scored 24/24, 12/12 each type, baseline 0/24, binary confidence Brier .0001. User supplied separate-chat response; model/version unknown and isolation/tool use self-reported. Arithmetic pilot, not causal evidence. AU-E0011 next: pre-intervention examples only, extrapolation baseline, counterbalanced intervention and control. Earlier audit runtime claims remain insufficiently evidenced. Drive unused.
+E0010 24/24. E0011 preregistered and frozen: 12 worlds, 24 questions, extrapolation 12/24, oracle checks pass. No model tested yet. Null-effect interventions excluded by design. Await separate chat response. Drive unused.
