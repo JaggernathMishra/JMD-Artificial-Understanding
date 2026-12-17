@@ -27,3 +27,6 @@ Předregistrace 16a3193290b595b69375550114c7f5902648c063. JS 81 podmínek, match
 
 # Cyklus 010
 AU-A001: skutečné spuštění E0001/E0007, shodné Git hashe a výsledky, oprava nedoloženého původního provedení. E0010 prospektivní protokol, nikoli provedený test. Drive nepoužit.
+
+# Cyklus 014
+E0010 user supplied response scored 24/24, baseline 0/24, Brier .0001. Criteria met. Model identity and isolation not independently verified. Next E0011 stronger controls.
