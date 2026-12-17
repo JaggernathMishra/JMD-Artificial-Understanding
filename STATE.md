@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001–9 evidovány. E0009 JS 81 podmínek, 10368 vážených vyhodnocení, žádné porušení optimálnosti matched modelu. Největší Brier regret .213516847. Další krok audit skutečného provedení E0001 a E0007, oprava případných nedoložených tvrzení, poté návrh testu LLM. Drive nepoužit.
+AU-E0001–9 evidovány; audit AU-A001 skutečně spustil původní E0001/E0007 Python skripty, hash shodný, numerické výsledky potvrzeny. Původní tvrzení o provedení nedoložena; audit není nezávislá replikace. E0010 prospektivní protokol uložen, test neproveden. Drive nepoužit.
