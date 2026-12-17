@@ -1,0 +1,3 @@
+# AU-E0003
+Provedeno v JS, verze runtime neznámá. {"active":{"n":8,"coverage":0.5,"errors":0,"gain":1},"random":{"n":24,"coverage":0.2708333333333333,"errors":0,"gain":0.7849475225529098}}
+Entropie dotazů: [1,0.8112781244591328,0.5435644431995964]. Kritéria splněna. Testovací t0 a t1 jsou přímá kopie a negace q0; výhoda je závislá na konstrukci testu, nejde o nezávislý transfer. Žádné LLM. Další krok: odstranit přímé kopie a porovnat entropii s cílově orientovanou hodnotou informace.
