@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001–4 evidovány. AU-E0004 provedeno v JS, 48 kombinací: globální 0 %, uniformní 41.667 %, cílová 75 % pokrytí, bez chyb. Konstruktivní protipříklad, známá správná třída. AU-E0005: test chybně specifikované třídy, falešné jistoty a detekce nekonzistence. Drive neověřen, nepoužit.
+AU-E0001–5 evidovány. AU-E0005 provedeno v JS, 384 trajektorií. Úzká třída out-of-class: chyby 192/288, 256/384, 96/96 vydaných predikcí při 1,2,3 důkazech; konflikty 0/288,64/288,192/288. Široká třída nulové pokrytí. AU-E0006: porovnat falsifikační dotazy a postupné rozšíření třídy. Drive neověřen, nepoužit.
