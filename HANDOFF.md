@@ -1,2 +1,2 @@
-# Předání 006
-Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0006/{PROTOCOL,RESULT}.md. AU-E0006 hotov. AU-E0007: předregistruj oddělenou implementaci v Pythonu pro reprodukci E0006 a rozšíření o šum; odliš reprodukci od nezávislé replikace, měř falešné konflikty a chyby. Drive pouze projektový účet, neověřen. Bez placených služeb.
+# Předání 007
+Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0007/{PROTOCOL,RESULT}.md. AU-E0007 reprodukoval pouze časování, ne predikce po rozšíření. AU-E0008 předregistruj porovnání tvrdého konfliktu a pravděpodobnostního modelu s explicitním šumem a prior nad třídami; měř Brier score, pokrytí, falešné odmítnutí. Drive pouze projektový účet, neověřen.
