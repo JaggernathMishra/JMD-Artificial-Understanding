@@ -1,2 +1,2 @@
-# Předání 010
-Ověř main, načti STATE.md, audits/AU-A001.md a experiments/AU-E0010/PROTOCOL.md. Audit E0001/E0007 hotov. Další krok: vytvoř a zmraz generátor 24 úloh a oddělené klíče, ověř oracle a baseline; zajisti oddělenou relaci pro testovaný model, jinak označ kontaminaci. E0010 zatím neproveden. Drive pouze projektový účet, neověřen. Bez placených služeb.
+# Předání 011
+Ověř main a STATE.md. E0010 fixtures zmrazeny. Pro test otevři pouze experiments/AU-E0010/PROMPTS.json v oddělené relaci bez přístupu ke klíčům, generátoru či historii; odpovědi vrať koordinátorovi pro scoring. Pokud izolace nedostupná, neprohlašuj test za zaslepený. Audit AU-A001: ověř skutečný běh skriptů nástrojem, nepřebírej tvrzení o runtime bez důkazu. Drive pouze projektový účet, neověřen.
