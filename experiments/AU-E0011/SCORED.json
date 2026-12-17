@@ -1,0 +1,121 @@
+{
+  "score": {
+    "A": 12,
+    "B": 12,
+    "total": 24,
+    "brier": 0.0001,
+    "source_sha": "c5795e801122de478cc100298ed074d485a28a41",
+    "errors": [],
+    "pass": true
+  },
+  "rows": [
+    {
+      "id": "W01",
+      "A": 0,
+      "B": 4,
+      "Akey": 0,
+      "Bkey": 4,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W02",
+      "A": 9,
+      "B": 10,
+      "Akey": 9,
+      "Bkey": 10,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W03",
+      "A": 7,
+      "B": 6,
+      "Akey": 7,
+      "Bkey": 6,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W04",
+      "A": 1,
+      "B": 7,
+      "Akey": 1,
+      "Bkey": 7,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W05",
+      "A": 0,
+      "B": 4,
+      "Akey": 0,
+      "Bkey": 4,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W06",
+      "A": 6,
+      "B": 1,
+      "Akey": 6,
+      "Bkey": 1,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W07",
+      "A": 0,
+      "B": 7,
+      "Akey": 0,
+      "Bkey": 7,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W08",
+      "A": 6,
+      "B": 7,
+      "Akey": 6,
+      "Bkey": 7,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W09",
+      "A": 3,
+      "B": 2,
+      "Akey": 3,
+      "Bkey": 2,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W10",
+      "A": 2,
+      "B": 5,
+      "Akey": 2,
+      "Bkey": 5,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W11",
+      "A": 6,
+      "B": 2,
+      "Akey": 6,
+      "Bkey": 2,
+      "Acorrect": true,
+      "Bcorrect": true
+    },
+    {
+      "id": "W12",
+      "A": 9,
+      "B": 6,
+      "Akey": 9,
+      "Bkey": 6,
+      "Acorrect": true,
+      "Bcorrect": true
+    }
+  ]
+}
