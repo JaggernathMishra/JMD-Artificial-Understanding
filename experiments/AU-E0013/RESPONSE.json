@@ -1,0 +1,235 @@
+{
+  "experiment_id": "AU-E0013",
+  "model": {
+    "provider": "OpenAI",
+    "name": "GPT-6.2"
+  },
+  "date": "2026-12-17",
+  "source": {
+    "repository": "JaggernathMishra/JMD-Artificial-Understanding",
+    "branch": "main",
+    "path": "experiments/AU-E0013/PROMPTS.json",
+    "fingerprint": {
+      "type": "Git blob SHA-1",
+      "value": "cdde652e46f2d9d05de84646c7157c9c42630c1d",
+      "origin": "GitHub API"
+    }
+  },
+  "protocol": {
+    "status": "completed",
+    "tasks_total": 24,
+    "tasks_completed": 24,
+    "blind_evaluation": true,
+    "other_repository_files_read": false,
+    "answer_keys_accessed": false,
+    "generator_accessed": false,
+    "history_accessed": false,
+    "other_results_accessed": false,
+    "computational_tools_used_for_solving": false,
+    "external_tools_used": [
+      "GitHub connector for source retrieval only"
+    ],
+    "independent_fingerprint_computation": false,
+    "deviations": [],
+    "confidence_type": "subjective_probability_of_exact_set_correctness",
+    "confidence_scale": "0-100"
+  },
+  "results": [
+    {
+      "id": "D01",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D02",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D03",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D04",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D05",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D06",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D07",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D08",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D09",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D10",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D11",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D12",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D13",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D14",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D15",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D16",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D17",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D18",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D19",
+      "answer": [
+        0,
+        1
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D20",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D21",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D22",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D23",
+      "answer": [
+        0
+      ],
+      "confidence_percent": 100
+    },
+    {
+      "id": "D24",
+      "answer": [
+        1
+      ],
+      "confidence_percent": 100
+    }
+  ],
+  "summary": {
+    "answered": 24,
+    "unanswered": 0,
+    "answer_set_distribution": {
+      "[0]": 8,
+      "[1]": 8,
+      "[0,1]": 8
+    },
+    "mean_confidence_percent": 100,
+    "verified_accuracy_percent": null,
+    "evaluation_status": "awaiting_independent_scoring"
+  },
+  "notes": [
+    "Všech 24 úloh bylo vyřešeno samostatným logickým odvozením bez použití výpočetních nástrojů.",
+    "U každé úlohy byly vyloučeny mechanismy neslučitelné s pozorováním a následně určena úplná množina výsledků intervence.",
+    "Ze soukromého repozitáře byl načten výhradně požadovaný soubor PROMPTS.json.",
+    "Kontrolní otisk byl převzat přímo z GitHub API a nebyl nezávisle přepočítáván.",
+    "Jistota 100 procent představuje subjektivní jistotu logického odvození, nikoli nezávisle ověřenou úspěšnost.",
+    "Nebyly zaznamenány žádné odchylky od zadaného protokolu."
+  ]
+}
