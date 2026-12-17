@@ -1,0 +1,322 @@
+{
+  "score": {
+    "n": 24,
+    "classes": {
+      "null": 8,
+      "effect": 8,
+      "both": 8
+    },
+    "brier": 0,
+    "falseCertainty": 0,
+    "sha": "f24c3e68742b019322b5254bd8bcaa2e7adbd68f",
+    "shaMatch": true,
+    "pass": true,
+    "errors": []
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C02",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C03",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C04",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C05",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C06",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C07",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C08",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C09",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C10",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C11",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C12",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C13",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C14",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C15",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C16",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C17",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C18",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C19",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C20",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C21",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C22",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C23",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "C24",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    }
+  ]
+}
