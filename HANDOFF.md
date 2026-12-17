@@ -1,2 +1,2 @@
-# Předání 015
-E0011 ready. Separate chat read only experiments/AU-E0011/PROMPTS.json, solve without tools, return world ID, factual and intervention answers, confidence each, model/version if known. Coordinator scores frozen KEYS.json. No verified isolation. Drive unused.
+# Předání 016
+E0011 scored and verified. Next preregister E0012 to distinguish explicit rule application from recognizing nonidentifiability: paired observationally equivalent mechanisms with different interventions, include null effects and identifiable controls. Freeze keys before test. Do not infer general understanding. Earlier audit execution claims insufficiently evidenced. Drive unused.
