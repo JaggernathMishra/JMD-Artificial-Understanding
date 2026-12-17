@@ -1,0 +1,2 @@
+# Provedeno 2026-12-17
+Python 3.13.5, bez LLM. Jediné nalezené parametry (3,2). Kontrola A 7/7 B 7/7; transfer A 2/14 B 14/14. Surové výstupy x=0..20: y=[2,5,1,4,0,3,6,2,5,1,4,0,3,6,2,5,1,4,0,3,6]; B totožné s y; A=[2,5,1,4,0,3,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6]. Kritéria splněna. Omezení: známá třída funkcí, deterministická demonstrace, žádná nezávislá replikace. Nejde o důkaz porozumění.
