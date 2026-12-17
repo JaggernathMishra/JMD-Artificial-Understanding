@@ -1,2 +1,2 @@
-# Předání 014
-Read STATE.md and experiments/AU-E0010/RESULT.md. E0010 scored, no errors. Next preregister E0011 with paired factual/interventional questions, pre-intervention examples only, strong affine extrapolation baseline and oracle; avoid ceiling effect. Freeze prompts and keys before separate chat. Model identity unknown for E0010. Do not claim verified isolation. Drive unused.
+# Předání 015
+E0011 ready. Separate chat read only experiments/AU-E0011/PROMPTS.json, solve without tools, return world ID, factual and intervention answers, confidence each, model/version if known. Coordinator scores frozen KEYS.json. No verified isolation. Drive unused.
