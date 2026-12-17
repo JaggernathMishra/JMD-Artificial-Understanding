@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-E0010–13 96/96 aggregate, E0013 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. E0010 model unknown; E0011–13 GPT-6.2 self-reported. Isolation unverified. Ceiling effect. Next E0014 substantially harder hypothesis discovery and discriminating query selection; preregister before generation. Drive unused.
+E0010–13 96/96. E0014 preregistered and frozen: 24 GF(2) polynomial worlds, 256 candidate rules, 12 ambiguous and 12 identified. Ambiguous optimal query random expected 4/12, first 3/12, oracle 12/12. Await response. No independent oracle implementation yet. Drive unused.
