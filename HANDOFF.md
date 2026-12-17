@@ -1,2 +1,2 @@
-# Předání 019
-E0012 scored and verified. Next preregister E0013 with equal survivor counts across identifiable and ambiguous cases, varying mechanisms and interventions; compare count-only and first-consistent baselines. Preserve frozen E0012. Earlier runtime audit claims insufficiently evidenced. Drive unused.
+# Předání 020
+E0013 ready. Separate chat reads only experiments/AU-E0013/PROMPTS.json, returns complete sets and confidence, model and SHA, no solving tools. Score against frozen KEYS.json. Explicit finite enumeration limitation. Earlier runtime audit claims insufficiently evidenced. Drive unused.
