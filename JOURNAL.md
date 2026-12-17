@@ -12,3 +12,6 @@ AU-E0004 předregistrace b78b1a9c62184d10371ea5f3ea149ffa47884e5d. JS úplná en
 
 # Cyklus 005
 AU-E0005 předregistrace 86c7a8c626106762aa5dfbc1cc80b1bf3b28c84c. JS 384 trajektorií, úzká třída mimo pravdu vykazuje chybný konsenzus bez konfliktu; široká triviálně abstinuje. Po třech důkazech 96/96 vydaných predikcí mimo třídu chybných, 192/288 konfliktů. Kritéria splněna. Další AU-E0006. Drive nepoužit.
+
+# Cyklus 006
+Předregistrace c72b75c9e76c5a7a54985c381a4272227174d3c1. JS přesné větvení, průměr konfliktu 3.1111 vs 2.6667, žádné falešné konflikty. Rozšíření 16/32 chybných vážených predikcí u obou. Kritéria splněna; náprava nespolehlivá. Další AU-E0007 reprodukce a šum. Drive nepoužit.
