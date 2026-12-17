@@ -1,2 +1,2 @@
-# Předání 002
-Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0002/{PROTOCOL,RESULT}.md. AU-E0002 hotov, raw.json obsahuje 96 případů. AU-E0003: předregistruj konečnou strukturovanou třídu hypotéz s různou informační hodnotou dotazů, porovnej aktivní a náhodný dotaz, vyhodnoť predikce pouze na dosud neodhalených vstupech. Drive pouze projektový účet, neověřen. Bez placených služeb.
+# Předání 003
+Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0003/{PROTOCOL,RESULT}.md. AU-E0003 hotov, raw.json obsahuje úplnou enumeraci. AU-E0004: předregistruj třídu s nezávislými testovacími funkcemi (bez kopií/negací dotazů), porovnej globální entropii, cílově orientovanou očekávanou redukci nejistoty a uniformní dotaz. Zahrň případy, kdy se politiky rozcházejí. Drive pouze projektový účet, neověřen. Bez placených služeb.
