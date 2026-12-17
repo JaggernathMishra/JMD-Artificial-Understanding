@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-E0010–13 96/96. E0014 preregistered and frozen: 24 GF(2) polynomial worlds, 256 candidate rules, 12 ambiguous and 12 identified. Ambiguous optimal query random expected 4/12, first 3/12, oracle 12/12. Await response. No independent oracle implementation yet. Drive unused.
+E0010–13 96/96; E0014 set 23/24, query 24/24, ambiguous set/query 12/12, regret 0, set Brier .0411958333, query Brier .000175. H04 wrong at 99% confidence. Both primary criteria met; second coefficient enumeration agrees 24/24; API SHA matched. Isolation self-reported. Next E0015 preregister controlled verification/revision experiment, distinguish reasoning from transcription errors. Drive unused.
