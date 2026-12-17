@@ -1,0 +1,3 @@
+# AU-E0011
+{"A":12,"B":12,"total":24,"brier":0.0001,"source_sha":"c5795e801122de478cc100298ed074d485a28a41","errors":[],"pass":true}
+GPT-6.2 self-reported; isolation and tool abstention not independently verified. Baseline 12/24, intervention 0/12. Explicit equations and non-null interventions limit inference. Confidence Brier on binary correctness. Next test null effects and observationally equivalent mechanisms.
