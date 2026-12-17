@@ -1,0 +1,1565 @@
+{
+  "instructions": "Each world has its own unknown rule y = c0 XOR (c1*a) XOR (c2*b) XOR (c3*c) XOR (c4*d) XOR (c5*a*b) XOR (c6*b*c) XOR (c7*c*d), all coefficients binary. Inputs [a,b,c,d]. Determine target output from six observations, indexed 1–6 in listed order.",
+  "tasks": [
+    {
+      "id": "V01",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V02",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "V03",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V04",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V05",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V06",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "V07",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V08",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "V09",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V10",
+      "observations": [
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V11",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "V12",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V13",
+      "observations": [
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V14",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V15",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V16",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "V17",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V18",
+      "observations": [
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V19",
+      "observations": [
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V20",
+      "observations": [
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V21",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "V22",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "V23",
+      "observations": [
+        {
+          "input": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "output": 0
+        }
+      ],
+      "target": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "V24",
+      "observations": [
+        {
+          "input": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "output": 1
+        },
+        {
+          "input": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "output": 0
+        },
+        {
+          "input": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "output": 1
+        }
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        1
+      ]
+    }
+  ]
+}
