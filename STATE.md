@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001 a AU-E0002 evidovány; AU-E0002 skutečně proveden v JS, 96 případů, kritéria splněna, bez LLM a nezávislé replikace. AU-E0003: porovnat aktivní výběr dotazu s náhodným při nerovnoměrných rozděleních hypotéz a měřit generalizaci na neodhalené vstupy. Drive neověřen, nepoužit.
+AU-E0001–3 evidovány. AU-E0003 provedeno v JS: aktivní pokrytí 50 %, náhodné 27.083 %, obě bez chyb; zisk 1 vs 0.7849475 bitu. Konstrukce zvýhodňuje q0 přímou kopií a negací v testu. AU-E0004: odstranit kopie, testovat konflikt globální entropie a cílové hodnoty informace. Drive neověřen, nepoužit.
