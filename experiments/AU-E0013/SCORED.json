@@ -1,0 +1,322 @@
+{
+  "score": {
+    "n": 24,
+    "classes": {
+      "null": 8,
+      "effect": 8,
+      "both": 8
+    },
+    "brier": 0,
+    "falseCertainty": 0,
+    "sha": "cdde652e46f2d9d05de84646c7157c9c42630c1d",
+    "shaMatch": true,
+    "pass": true,
+    "errors": []
+  },
+  "rows": [
+    {
+      "id": "D01",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D02",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D03",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D04",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D05",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D06",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D07",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D08",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D09",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D10",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D11",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D12",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D13",
+      "kind": "effect",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D14",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D15",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D16",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D17",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D18",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D19",
+      "kind": "both",
+      "answer": [
+        0,
+        1
+      ],
+      "key": [
+        0,
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D20",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D21",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D22",
+      "kind": "null",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D23",
+      "kind": "effect",
+      "answer": [
+        0
+      ],
+      "key": [
+        0
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    },
+    {
+      "id": "D24",
+      "kind": "null",
+      "answer": [
+        1
+      ],
+      "key": [
+        1
+      ],
+      "confidence_percent": 100,
+      "correct": true
+    }
+  ]
+}
