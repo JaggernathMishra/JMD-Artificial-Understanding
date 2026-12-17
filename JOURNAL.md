@@ -18,3 +18,6 @@ Předregistrace c72b75c9e76c5a7a54985c381a4272227174d3c1. JS přesné větvení,
 
 # Cyklus 007
 Předregistrace e22a9c0aba37f8f005472761e95bc27e5199afb3. Python 3.13.5 reprodukce časování, šum zvyšuje falešné konflikty. Viz RESULT.md. Další AU-E0008. Drive nepoužit.
+
+# Cyklus 008
+Předregistrace cbebbaff26a71112351d85adac0d9eb2a2aca675. JS 256 kombinací podmínek, matched mixture Brier .174932 vs hard .209667; uniform truth uniform .25 vs mixture .311002. Bayes coverage při .9 nulové. Kritéria splněna. Další AU-E0009. Drive nepoužit.
