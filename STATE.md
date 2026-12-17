@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-E0010 24/24; E0011 GPT-6.2 self-reported 24/24, factual 12/12, intervention 12/12, baseline 12/24, Brier .0001. Source SHA matched. Criteria met. Isolation/tool abstention self-reported. Next E0012: observational equivalence, null effects, underdetermination and abstention. Drive unused.
+E0010 and E0011 24/24 each. E0012 frozen 24 tasks, 8 each null/effect/both, oracle 24/24, first consistent 16/24, always both 8/24. Await isolated response. Survivor-count shortcut documented. Drive unused.
