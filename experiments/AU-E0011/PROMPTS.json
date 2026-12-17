@@ -1,0 +1,50 @@
+[
+  {
+    "id": "W01",
+    "prompt": "All arithmetic modulo 11. F(x)=4x+3; G(z)=8z+5; Y=G(F(x)). Factual examples (x,Y): [[0,7],[1,6],[2,5]]. For x=7, give (A) factual Y and (B) Y after replacing F output by constant 4. G is unchanged."
+  },
+  {
+    "id": "W02",
+    "prompt": "All arithmetic modulo 11. F(x)=6x+8; G(z)=4z+7; Y=G(F(x)). Factual examples (x,Y): [[0,6],[1,8],[2,10]]. For x=7, give (A) factual Y and (B) Y after replacing F output by constant 9. G is unchanged."
+  },
+  {
+    "id": "W03",
+    "prompt": "All arithmetic modulo 11. F(x)=4x+8; G(z)=4z+4; Y=G(F(x)). Factual examples (x,Y): [[0,3],[1,8],[2,2]]. For x=3, give (A) factual Y and (B) Y after replacing F output by constant 6. G is unchanged."
+  },
+  {
+    "id": "W04",
+    "prompt": "All arithmetic modulo 11. F(x)=3x+0; G(z)=7z+4; Y=G(F(x)). Factual examples (x,Y): [[0,4],[1,3],[2,2]]. For x=3, give (A) factual Y and (B) Y after replacing F output by constant 2. G is unchanged."
+  },
+  {
+    "id": "W05",
+    "prompt": "All arithmetic modulo 11. F(x)=6x+9; G(z)=8z+2; Y=G(F(x)). Factual examples (x,Y): [[0,8],[1,1],[2,5]]. For x=9, give (A) factual Y and (B) Y after replacing F output by constant 3. G is unchanged."
+  },
+  {
+    "id": "W06",
+    "prompt": "All arithmetic modulo 11. F(x)=8x+2; G(z)=4z+4; Y=G(F(x)). Factual examples (x,Y): [[0,1],[1,0],[2,10]]. For x=6, give (A) factual Y and (B) Y after replacing F output by constant 2. G is unchanged."
+  },
+  {
+    "id": "W07",
+    "prompt": "All arithmetic modulo 11. F(x)=3x+7; G(z)=8z+5; Y=G(F(x)). Factual examples (x,Y): [[0,6],[1,8],[2,10]]. For x=8, give (A) factual Y and (B) Y after increasing F constant by 5. G is unchanged."
+  },
+  {
+    "id": "W08",
+    "prompt": "All arithmetic modulo 11. F(x)=6x+10; G(z)=9z+7; Y=G(F(x)). Factual examples (x,Y): [[0,9],[1,8],[2,7]]. For x=3, give (A) factual Y and (B) Y after increasing F constant by 5. G is unchanged."
+  },
+  {
+    "id": "W09",
+    "prompt": "All arithmetic modulo 11. F(x)=2x+5; G(z)=6z+7; Y=G(F(x)). Factual examples (x,Y): [[0,4],[1,5],[2,6]]. For x=10, give (A) factual Y and (B) Y after increasing F constant by 9. G is unchanged."
+  },
+  {
+    "id": "W10",
+    "prompt": "All arithmetic modulo 11. F(x)=5x+1; G(z)=8z+0; Y=G(F(x)). Factual examples (x,Y): [[0,8],[1,4],[2,0]]. For x=7, give (A) factual Y and (B) Y after increasing F constant by 10. G is unchanged."
+  },
+  {
+    "id": "W11",
+    "prompt": "All arithmetic modulo 11. F(x)=7x+9; G(z)=2z+6; Y=G(F(x)). Factual examples (x,Y): [[0,2],[1,5],[2,8]]. For x=5, give (A) factual Y and (B) Y after increasing F constant by 9. G is unchanged."
+  },
+  {
+    "id": "W12",
+    "prompt": "All arithmetic modulo 11. F(x)=5x+2; G(z)=2z+9; Y=G(F(x)). Factual examples (x,Y): [[0,2],[1,1],[2,0]]. For x=4, give (A) factual Y and (B) Y after increasing F constant by 4. G is unchanged."
+  }
+]
