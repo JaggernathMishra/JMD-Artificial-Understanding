@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001–3 evidovány. AU-E0003 provedeno v JS: aktivní pokrytí 50 %, náhodné 27.083 %, obě bez chyb; zisk 1 vs 0.7849475 bitu. Konstrukce zvýhodňuje q0 přímou kopií a negací v testu. AU-E0004: odstranit kopie, testovat konflikt globální entropie a cílové hodnoty informace. Drive neověřen, nepoužit.
+AU-E0001–4 evidovány. AU-E0004 provedeno v JS, 48 kombinací: globální 0 %, uniformní 41.667 %, cílová 75 % pokrytí, bez chyb. Konstruktivní protipříklad, známá správná třída. AU-E0005: test chybně specifikované třídy, falešné jistoty a detekce nekonzistence. Drive neověřen, nepoužit.
