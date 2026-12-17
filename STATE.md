@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-E0010–E0012 each 24/24 (72/72 total); E0012 null/effect/both 8/8 each, false certainty 0, Brier 0, API blob SHA matched. GPT-6.2 self-reported for E0011–12, E0010 unknown. Isolation unverified. Ceiling effect and survivor-count shortcut. Next E0013 equal surviving candidate counts across classes, stronger controls. Drive unused.
+E0010–12 72/72. E0013 preregistered and frozen 24 tasks, exactly two survivors per task, balanced classes and answers. Baselines 8/24 count-only, 16/24 first, oracle 24/24. Await response. Drive unused.
