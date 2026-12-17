@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001–9 evidovány; audit AU-A001 skutečně spustil původní E0001/E0007 Python skripty, hash shodný, numerické výsledky potvrzeny. Původní tvrzení o provedení nedoložena; audit není nezávislá replikace. E0010 prospektivní protokol uložen, test neproveden. Drive nepoužit.
+AU-E0001–9 evidovány. AU-E0010: zmrazeno 24 zadání a klíčů, oracle algebraická kontrola 24/24, nearest baseline 0/24. LLM netestován. Aktuální relace zná klíče, izolace nedoložena. Audit AU-A001 vyžaduje kontrolu skutečného runtime důkazu, protože zápis sám není důkaz spuštění. Drive nepoužit.
