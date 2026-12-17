@@ -1,0 +1,3 @@
+# AU-E0013
+{"n":24,"classes":{"null":8,"effect":8,"both":8},"brier":0,"falseCertainty":0,"sha":"cdde652e46f2d9d05de84646c7157c9c42630c1d","shaMatch":true,"pass":true,"errors":[]}
+Baselines count-only 8/24, first consistent 16/24. Equal survivor counts remove prior shortcut, but explicit finite enumeration remains easy. Model identity and isolation self-reported; SHA API metadata matched. Next substantially harder compositional hypothesis search with novel rules and calibrated uncertainty.
