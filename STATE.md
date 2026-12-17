@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001–6 evidovány. AU-E0006 JS: průměr prvního konfliktu 3.1111 uniformní vs 2.6667 adaptivní, žádný falešný konflikt, po rozšíření 16/32 vážených vydaných predikcí chybných u obou. Kritéria splněna, náprava nespolehlivá. AU-E0007: nezávisle implementovat replikaci E0006 a testovat robustnost vůči šumu. Drive neověřen, nepoužit.
+AU-E0001–7 evidovány. AU-E0007 Python reprodukce časování E0006, při 10% šumu 89.08% detekce a 32.76% falešných konfliktů. Bez nezávislé replikace. AU-E0008: Bayesovská nejistota modelu a šumu, porovnat tvrdé odmítnutí a kalibrovanou predikci. Drive nepoužit.
