@@ -33,3 +33,6 @@ E0010 user supplied response scored 24/24, baseline 0/24, Brier .0001. Criteria 
 
 # Cyklus 015
 E0011 preregistered 8ab059ab53cc5f61926ffb0da389838f145e8597; frozen fixtures verified, baseline 12/24, no LLM response. Null-effect excluded. Await separate chat.
+
+# Cyklus 016
+E0011 scored 24/24, baseline 12/24, intervention 12/12 vs 0/12. Source SHA matches. GPT-6.2 self-reported. Next E0012 nonidentifiability and null effects.
