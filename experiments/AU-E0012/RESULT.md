@@ -1,0 +1,3 @@
+# AU-E0012
+{"n":24,"classes":{"null":8,"effect":8,"both":8},"brier":0,"falseCertainty":0,"sha":"f24c3e68742b019322b5254bd8bcaa2e7adbd68f","shaMatch":true,"pass":true,"errors":[]}
+Baselines first consistent 16/24, always both 8/24. Survivor count shortcut remains; no general calibration or causal understanding claim. Isolation and model identity self-reported. SHA compared with API metadata, not independently recomputed.
