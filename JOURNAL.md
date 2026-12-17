@@ -45,3 +45,6 @@ E0012 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. Ceili
 
 # Cyklus 020
 E0013 preregistered 65fcbd9a1746eb0f8b1ff2b7419bf714538f772c; frozen fixtures verified. Equal survivor counts, baseline 8/24 count-only, 16/24 first, oracle 24/24. Await model.
+
+# Cyklus 021
+E0013 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. Ceiling effect across four pilots; move to harder hypothesis discovery and query selection. Isolation self-reported.
