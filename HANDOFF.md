@@ -1,2 +1,2 @@
-# Předání 018
-E0012 ready; separate chat reads only experiments/AU-E0012/PROMPTS.json, answers complete sets and confidence, no computational tools, reports model and source SHA. Score against KEYS.json. Next remove survivor-count shortcut. Earlier runtime audit claims insufficiently evidenced. Drive unused.
+# Předání 019
+E0012 scored and verified. Next preregister E0013 with equal survivor counts across identifiable and ambiguous cases, varying mechanisms and interventions; compare count-only and first-consistent baselines. Preserve frozen E0012. Earlier runtime audit claims insufficiently evidenced. Drive unused.
