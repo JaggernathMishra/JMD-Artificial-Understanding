@@ -36,3 +36,6 @@ E0011 preregistered 8ab059ab53cc5f61926ffb0da389838f145e8597; frozen fixtures ve
 
 # Cyklus 016
 E0011 scored 24/24, baseline 12/24, intervention 12/12 vs 0/12. Source SHA matches. GPT-6.2 self-reported. Next E0012 nonidentifiability and null effects.
+
+# Cykly 017–018
+E0012 preregistered 3b39cb0590e1ccfb20a8be8e561c5a3e38af33c1; fixtures frozen and verified. Baselines 8/24 and 16/24. Survivor-count shortcut documented. No model response.
