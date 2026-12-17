@@ -1,0 +1,3 @@
+# AU-E0006
+Executed JS, runtime version unknown. [{"policy":"uniform","meanFirst":3.1111111111111103,"falseConflicts":0,"fixed":{"issued":0,"errors":0},"expanded":{"issued":32.000000000000085,"errors":15.999999999999977}},{"policy":"adaptive","meanFirst":2.6666666666666665,"falseConflicts":0,"fixed":{"issued":0,"errors":0},"expanded":{"issued":32,"errors":16}}]
+Weighted counts sum over truth and initial input, with exact policy branching. No independent replication or LLM. Expansion can issue wrong predictions; known nested classes and noiseless observations limit scope.
