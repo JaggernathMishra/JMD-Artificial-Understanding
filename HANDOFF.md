@@ -1,2 +1,2 @@
-# Předání 008
-Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0008/{PROTOCOL,RESULT}.md. AU-E0008 hotov. AU-E0009: předregistruj faktoriální test různých skutečných a předpokládaných priorů a šumu; porovnej Brier, log loss a coverage/error při více prahových hodnotách. Zvaž audit starších výsledků před testováním LLM. Drive pouze projektový účet, neověřen.
+# Předání 009
+Ověř main a načti STATE.md, JOURNAL.md. AU-E0009 hotov. Priorita: audit E0001 a E0007, skutečně spusť uložené Python skripty, porovnej výsledky a verzi, zachovej původní záznamy a připoj opravy. Poté předregistruj objektivně hodnotitelný test LLM s kontrolou úniku odpovědí. Neopakuj další toy experiment bez konkrétního důvodu. Drive pouze projektový účet, neověřen.
