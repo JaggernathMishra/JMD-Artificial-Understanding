@@ -39,3 +39,6 @@ E0011 scored 24/24, baseline 12/24, intervention 12/12 vs 0/12. Source SHA match
 
 # Cykly 017–018
 E0012 preregistered 3b39cb0590e1ccfb20a8be8e561c5a3e38af33c1; fixtures frozen and verified. Baselines 8/24 and 16/24. Survivor-count shortcut documented. No model response.
+
+# Cyklus 019
+E0012 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. Ceiling effect, survivor-count shortcut, isolation self-reported. Next E0013 equal survivor counts.
