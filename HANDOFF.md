@@ -1,2 +1,2 @@
-# Předání 016
-E0011 scored and verified. Next preregister E0012 to distinguish explicit rule application from recognizing nonidentifiability: paired observationally equivalent mechanisms with different interventions, include null effects and identifiable controls. Freeze keys before test. Do not infer general understanding. Earlier audit execution claims insufficiently evidenced. Drive unused.
+# Předání 018
+E0012 ready; separate chat reads only experiments/AU-E0012/PROMPTS.json, answers complete sets and confidence, no computational tools, reports model and source SHA. Score against KEYS.json. Next remove survivor-count shortcut. Earlier runtime audit claims insufficiently evidenced. Drive unused.
