@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-AU-E0001–7 evidovány. AU-E0007 Python reprodukce časování E0006, při 10% šumu 89.08% detekce a 32.76% falešných konfliktů. Bez nezávislé replikace. AU-E0008: Bayesovská nejistota modelu a šumu, porovnat tvrdé odmítnutí a kalibrovanou predikci. Drive nepoužit.
+AU-E0001–8 evidovány. AU-E0008 JS: matched mixture Brier .174932 vs hard .209667; uniform truth uniform .25 vs mixture .311002. Bayes coverage at .9 zero. AU-E0009: factorial sensitivity to prior and noise misspecification, compare proper scores and coverage. Drive nepoužit.
