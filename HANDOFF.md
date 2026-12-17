@@ -1,2 +1,2 @@
-# Předání 022
-E0014 ready; separate chat reads only experiments/AU-E0014/PROMPTS.json, returns target sets, query labels, separate confidence percentages, model and SHA. Score against KEYS.json; primary ambiguous set >=10/12, optimal query >=9/12. Independently cross-check oracle before final interpretation. Earlier runtime audit claims insufficiently evidenced. Drive unused.
+# Předání 023
+E0014 scored and verified; H04 only error, answer [0] vs [1], confidence 99%. Query optimal all. Next inspect H04 structure and preregister fresh matched tasks comparing unaided answer vs explicit independent verification, with controls and no answer leakage. Do not infer cause from one error. Earlier runtime audit claims insufficiently evidenced. Drive unused.
