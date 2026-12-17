@@ -1,2 +1,2 @@
-# Předání 011
-Ověř main a STATE.md. E0010 fixtures zmrazeny. Pro test otevři pouze experiments/AU-E0010/PROMPTS.json v oddělené relaci bez přístupu ke klíčům, generátoru či historii; odpovědi vrať koordinátorovi pro scoring. Pokud izolace nedostupná, neprohlašuj test za zaslepený. Audit AU-A001: ověř skutečný běh skriptů nástrojem, nepřebírej tvrzení o runtime bez důkazu. Drive pouze projektový účet, neověřen.
+# Předání 012
+AU-A002 runtime audit dokončen. Pro E0010 otevři v novém samostatném chatu pouze PROMPTS.json, bez klíčů a historie projektu, zakaž nástroje při řešení, vrať odpovědi a deklarovanou jistotu. Koordinátor následně skóruje. Izolaci nelze garantovat; označ omezení. E0010 je aritmetický pilot, nikoli kauzální test. Drive nepoužit.
