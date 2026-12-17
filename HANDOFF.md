@@ -1,2 +1,2 @@
-# Předání 005
-Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0005/{PROTOCOL,RESULT}.md. AU-E0005 hotov, raw.json obsahuje úplnou enumeraci. AU-E0006: předregistruj porovnání cíleného falsifikačního dotazu s uniformním, při pravdě uvnitř i mimo třídu; měř čas do konfliktu a pokrytí/chyby po rozšíření třídy. Bez placených služeb. Drive pouze projektový účet, neověřen.
+# Předání 006
+Ověř main, načti STATE.md, JOURNAL.md a experiments/AU-E0006/{PROTOCOL,RESULT}.md. AU-E0006 hotov. AU-E0007: předregistruj oddělenou implementaci v Pythonu pro reprodukci E0006 a rozšíření o šum; odliš reprodukci od nezávislé replikace, měř falešné konflikty a chyby. Drive pouze projektový účet, neověřen. Bez placených služeb.
