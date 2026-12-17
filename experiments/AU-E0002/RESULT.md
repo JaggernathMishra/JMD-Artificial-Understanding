@@ -1,0 +1,3 @@
+# AU-E0002
+Provedeno v JavaScriptu v nástrojovém runtime (verze neznámá). {"n":96,"firstErrors":96,"beforeCoverage":0,"afterCoverage":96,"consensusErrors":0,"sizes":["4,2"]}
+192 původně neznámých predikcí; první hypotéza 96 chyb; konsenzus 0 chyb, pokrytí 0/192 před dotazem, 96/192 po dotazu (jde o právě odhalené hodnoty, nikoli generalizaci). Všechna kritéria splněna. Úplná třída funkcí činí výsledek očekávaným; žádný LLM ani nezávislá replikace. Další test musí obsahovat dotazy s rozdílnou informační hodnotou a měřit predikci dosud neodhalených hodnot.
