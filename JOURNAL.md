@@ -21,3 +21,6 @@ Předregistrace e22a9c0aba37f8f005472761e95bc27e5199afb3. Python 3.13.5 reproduk
 
 # Cyklus 008
 Předregistrace cbebbaff26a71112351d85adac0d9eb2a2aca675. JS 256 kombinací podmínek, matched mixture Brier .174932 vs hard .209667; uniform truth uniform .25 vs mixture .311002. Bayes coverage při .9 nulové. Kritéria splněna. Další AU-E0009. Drive nepoužit.
+
+# Cyklus 009
+Předregistrace 16a3193290b595b69375550114c7f5902648c063. JS 81 podmínek, matched optimal, witness zvýšení chybných jistých predikcí: {"a":0.25,"b":0.01,"c":0.75,"d":0.01,"brier":0.32686150031317085,"log":0.9296660636040952,"thresholds":[{"t":0.7,"coverage":0.5000000000000001,"wrong":0.25000000000000006,"error":0.5},{"t":0.9,"coverage":0,"wrong":0,"error":null},{"t":0.95,"coverage":0,"wrong":0,"error":null}]}. Další audit E0001/E0007 a přechod k LLM. Drive nepoužit.
