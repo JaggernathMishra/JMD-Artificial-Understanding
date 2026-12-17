@@ -1,2 +1,2 @@
-# Předání 021
-E0013 scored and verified. End simple truth-table series. Next design E0014 with implicit compositional rules, competing hypotheses, unseen transfer and informative query selection; use objective oracle and strong baselines, avoid ceiling. Do not equate correctness with understanding. Earlier runtime audit claims insufficiently evidenced. Drive unused.
+# Předání 022
+E0014 ready; separate chat reads only experiments/AU-E0014/PROMPTS.json, returns target sets, query labels, separate confidence percentages, model and SHA. Score against KEYS.json; primary ambiguous set >=10/12, optimal query >=9/12. Independently cross-check oracle before final interpretation. Earlier runtime audit claims insufficiently evidenced. Drive unused.
