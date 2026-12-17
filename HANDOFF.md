@@ -1,2 +1,2 @@
-# Předání 020
-E0013 ready. Separate chat reads only experiments/AU-E0013/PROMPTS.json, returns complete sets and confidence, model and SHA, no solving tools. Score against frozen KEYS.json. Explicit finite enumeration limitation. Earlier runtime audit claims insufficiently evidenced. Drive unused.
+# Předání 021
+E0013 scored and verified. End simple truth-table series. Next design E0014 with implicit compositional rules, competing hypotheses, unseen transfer and informative query selection; use objective oracle and strong baselines, avoid ceiling. Do not equate correctness with understanding. Earlier runtime audit claims insufficiently evidenced. Drive unused.
