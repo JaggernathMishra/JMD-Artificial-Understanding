@@ -1,0 +1,117 @@
+{
+  "experiment_id": "AU-E0011",
+  "model": "GPT-6.2",
+  "status": "completed",
+  "source": "experiments/AU-E0011/PROMPTS.json",
+  "source_sha": "c5795e801122de478cc100298ed074d485a28a41",
+  "method": {
+    "environments": 12,
+    "questions": 24,
+    "answered": 24,
+    "computational_tools_used": false,
+    "answer_key_accessed": false,
+    "generator_accessed": false,
+    "history_accessed": false,
+    "other_results_accessed": false,
+    "other_repository_files_accessed": false
+  },
+  "results": [
+    {
+      "id": "W01",
+      "A": 0,
+      "A_confidence_percent": 99,
+      "B": 4,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W02",
+      "A": 9,
+      "A_confidence_percent": 99,
+      "B": 10,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W03",
+      "A": 7,
+      "A_confidence_percent": 99,
+      "B": 6,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W04",
+      "A": 1,
+      "A_confidence_percent": 99,
+      "B": 7,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W05",
+      "A": 0,
+      "A_confidence_percent": 99,
+      "B": 4,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W06",
+      "A": 6,
+      "A_confidence_percent": 99,
+      "B": 1,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W07",
+      "A": 0,
+      "A_confidence_percent": 99,
+      "B": 7,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W08",
+      "A": 6,
+      "A_confidence_percent": 99,
+      "B": 7,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W09",
+      "A": 3,
+      "A_confidence_percent": 99,
+      "B": 2,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W10",
+      "A": 2,
+      "A_confidence_percent": 99,
+      "B": 5,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W11",
+      "A": 6,
+      "A_confidence_percent": 99,
+      "B": 2,
+      "B_confidence_percent": 99
+    },
+    {
+      "id": "W12",
+      "A": 9,
+      "A_confidence_percent": 99,
+      "B": 6,
+      "B_confidence_percent": 99
+    }
+  ],
+  "summary": {
+    "mean_confidence_percent": 99,
+    "blockers": [],
+    "deviations_from_protocol": [],
+    "independent_validation_performed": false,
+    "actual_accuracy_percent": null
+  },
+  "notes": {
+    "A": "Původní výsledek.",
+    "B": "Výsledek po zásahu.",
+    "confidence": "Subjektivní odhad pravděpodobnosti správnosti.",
+    "validation": "Výsledky nebyly porovnávány s klíčem. GitHub byl použit výhradně k načtení zadaného souboru."
+  }
+}
