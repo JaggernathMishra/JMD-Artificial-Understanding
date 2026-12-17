@@ -1,0 +1,559 @@
+{
+  "score": {
+    "shaMatch": true,
+    "oracleCrosscheck": 24,
+    "set": 23,
+    "query": 24,
+    "ambSet": 12,
+    "ambQuery": 12,
+    "regret": 0,
+    "setBrier": 0.04119583333333332,
+    "queryBrier": 0.00017500000000000035,
+    "errors": [
+      {
+        "id": "H04",
+        "possible_target_outputs": [
+          0
+        ],
+        "optimal_query": "A",
+        "set_confidence_percent": 99,
+        "query_confidence_percent": 99,
+        "key": [
+          1
+        ],
+        "best": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "amb": false,
+        "setCorrect": false,
+        "queryCorrect": true,
+        "regret": 0
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "H01",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        0
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H02",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "C",
+        "D"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H03",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        0
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H04",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": false,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H05",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "A"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H06",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 96,
+      "query_confidence_percent": 98,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "C"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H07",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H08",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "C"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H09",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H10",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "C"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H11",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H12",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        0
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H13",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "B",
+      "set_confidence_percent": 97,
+      "query_confidence_percent": 99,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "B",
+        "D"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H14",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "B",
+        "C"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H15",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H16",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "B",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "B"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H17",
+      "possible_target_outputs": [
+        0
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        0
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H18",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 99,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "A"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H19",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 97,
+      "query_confidence_percent": 99,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "C"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H20",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "C",
+      "set_confidence_percent": 98,
+      "query_confidence_percent": 98,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "A",
+        "C"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H21",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H22",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H23",
+      "possible_target_outputs": [
+        0,
+        1
+      ],
+      "optimal_query": "B",
+      "set_confidence_percent": 97,
+      "query_confidence_percent": 98,
+      "key": [
+        0,
+        1
+      ],
+      "best": [
+        "B"
+      ],
+      "amb": true,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    },
+    {
+      "id": "H24",
+      "possible_target_outputs": [
+        1
+      ],
+      "optimal_query": "A",
+      "set_confidence_percent": 99,
+      "query_confidence_percent": 99,
+      "key": [
+        1
+      ],
+      "best": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "amb": false,
+      "setCorrect": true,
+      "queryCorrect": true,
+      "regret": 0
+    }
+  ]
+}
