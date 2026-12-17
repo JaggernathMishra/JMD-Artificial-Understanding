@@ -1,0 +1,2 @@
+# Validation
+12 worlds, 24 questions; algebraic cross-check and baseline checks all pass: true. Baseline 12/24, intervention 0/12. Generator deliberately excludes null-effect interventions; limits generalization. No model response yet.
