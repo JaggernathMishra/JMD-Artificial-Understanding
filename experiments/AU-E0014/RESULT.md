@@ -1,0 +1,3 @@
+# AU-E0014
+{"shaMatch":true,"oracleCrosscheck":24,"set":23,"query":24,"ambSet":12,"ambQuery":12,"regret":0,"setBrier":0.04119583333333332,"queryBrier":0.00017500000000000035,"errors":[{"id":"H04","possible_target_outputs":[0],"optimal_query":"A","set_confidence_percent":99,"query_confidence_percent":99,"key":[1],"best":["A","B","C","D"],"amb":false,"setCorrect":false,"queryCorrect":true,"regret":0}]}
+Cross-check by separate coefficient-vector enumeration and conditional determinacy (GF2 uniform affine posterior implies binary gains 0 or 1). Isolation self-reported. Selected synthetic cases; no open-world discovery.
