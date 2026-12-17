@@ -1,0 +1,2 @@
+# Validation
+24 tasks; 8 each null/effect/both. Independent table indexing cross-check 24/24. First consistent 16/24; always both 8/24. Limitation: identifiable cases have one surviving candidate, ambiguous cases two; counting survivors can solve ambiguity without causal reasoning. No model tested.
