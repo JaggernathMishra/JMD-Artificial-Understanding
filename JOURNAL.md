@@ -24,3 +24,6 @@ Předregistrace cbebbaff26a71112351d85adac0d9eb2a2aca675. JS 256 kombinací podm
 
 # Cyklus 009
 Předregistrace 16a3193290b595b69375550114c7f5902648c063. JS 81 podmínek, matched optimal, witness zvýšení chybných jistých predikcí: {"a":0.25,"b":0.01,"c":0.75,"d":0.01,"brier":0.32686150031317085,"log":0.9296660636040952,"thresholds":[{"t":0.7,"coverage":0.5000000000000001,"wrong":0.25000000000000006,"error":0.5},{"t":0.9,"coverage":0,"wrong":0,"error":null},{"t":0.95,"coverage":0,"wrong":0,"error":null}]}. Další audit E0001/E0007 a přechod k LLM. Drive nepoužit.
+
+# Cyklus 010
+AU-A001: skutečné spuštění E0001/E0007, shodné Git hashe a výsledky, oprava nedoloženého původního provedení. E0010 prospektivní protokol, nikoli provedený test. Drive nepoužit.
