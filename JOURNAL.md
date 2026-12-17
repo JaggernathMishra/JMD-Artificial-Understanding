@@ -9,3 +9,6 @@ AU-E0003 předregistrace e3bab8a9aa08c2d2f3ccf04f8dc99bdd30c96cb0. JS úplná en
 
 # Cyklus 004
 AU-E0004 předregistrace b78b1a9c62184d10371ea5f3ea149ffa47884e5d. JS úplná enumerace 48 kombinací, globální pokrytí 0/32, cílové 24/32, uniformní 40/96, bez chyb. Konstruktivní protipříklad, nikoli obecná převaha. Další AU-E0005. Drive nepoužit.
+
+# Cyklus 005
+AU-E0005 předregistrace 86c7a8c626106762aa5dfbc1cc80b1bf3b28c84c. JS 384 trajektorií, úzká třída mimo pravdu vykazuje chybný konsenzus bez konfliktu; široká triviálně abstinuje. Po třech důkazech 96/96 vydaných predikcí mimo třídu chybných, 192/288 konfliktů. Kritéria splněna. Další AU-E0006. Drive nepoužit.
