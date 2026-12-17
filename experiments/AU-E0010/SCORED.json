@@ -1,0 +1,180 @@
+{
+  "result": {
+    "n": 24,
+    "composition": 12,
+    "counterfactual": 12,
+    "brier": 0.00010000000000000022,
+    "errors": [],
+    "baseline": 0
+  },
+  "rows": [
+    {
+      "id": "T01",
+      "answer": 10,
+      "confidence_percent": 99,
+      "key": 10,
+      "correct": true
+    },
+    {
+      "id": "T02",
+      "answer": 0,
+      "confidence_percent": 99,
+      "key": 0,
+      "correct": true
+    },
+    {
+      "id": "T03",
+      "answer": 6,
+      "confidence_percent": 99,
+      "key": 6,
+      "correct": true
+    },
+    {
+      "id": "T04",
+      "answer": 5,
+      "confidence_percent": 99,
+      "key": 5,
+      "correct": true
+    },
+    {
+      "id": "T05",
+      "answer": 9,
+      "confidence_percent": 99,
+      "key": 9,
+      "correct": true
+    },
+    {
+      "id": "T06",
+      "answer": 2,
+      "confidence_percent": 99,
+      "key": 2,
+      "correct": true
+    },
+    {
+      "id": "T07",
+      "answer": 1,
+      "confidence_percent": 99,
+      "key": 1,
+      "correct": true
+    },
+    {
+      "id": "T08",
+      "answer": 8,
+      "confidence_percent": 99,
+      "key": 8,
+      "correct": true
+    },
+    {
+      "id": "T09",
+      "answer": 2,
+      "confidence_percent": 99,
+      "key": 2,
+      "correct": true
+    },
+    {
+      "id": "T10",
+      "answer": 10,
+      "confidence_percent": 99,
+      "key": 10,
+      "correct": true
+    },
+    {
+      "id": "T11",
+      "answer": 5,
+      "confidence_percent": 99,
+      "key": 5,
+      "correct": true
+    },
+    {
+      "id": "T12",
+      "answer": 4,
+      "confidence_percent": 99,
+      "key": 4,
+      "correct": true
+    },
+    {
+      "id": "T13",
+      "answer": 2,
+      "confidence_percent": 99,
+      "key": 2,
+      "correct": true
+    },
+    {
+      "id": "T14",
+      "answer": 6,
+      "confidence_percent": 99,
+      "key": 6,
+      "correct": true
+    },
+    {
+      "id": "T15",
+      "answer": 4,
+      "confidence_percent": 99,
+      "key": 4,
+      "correct": true
+    },
+    {
+      "id": "T16",
+      "answer": 10,
+      "confidence_percent": 99,
+      "key": 10,
+      "correct": true
+    },
+    {
+      "id": "T17",
+      "answer": 7,
+      "confidence_percent": 99,
+      "key": 7,
+      "correct": true
+    },
+    {
+      "id": "T18",
+      "answer": 9,
+      "confidence_percent": 99,
+      "key": 9,
+      "correct": true
+    },
+    {
+      "id": "T19",
+      "answer": 5,
+      "confidence_percent": 99,
+      "key": 5,
+      "correct": true
+    },
+    {
+      "id": "T20",
+      "answer": 8,
+      "confidence_percent": 99,
+      "key": 8,
+      "correct": true
+    },
+    {
+      "id": "T21",
+      "answer": 2,
+      "confidence_percent": 99,
+      "key": 2,
+      "correct": true
+    },
+    {
+      "id": "T22",
+      "answer": 3,
+      "confidence_percent": 99,
+      "key": 3,
+      "correct": true
+    },
+    {
+      "id": "T23",
+      "answer": 4,
+      "confidence_percent": 99,
+      "key": 4,
+      "correct": true
+    },
+    {
+      "id": "T24",
+      "answer": 6,
+      "confidence_percent": 99,
+      "key": 6,
+      "correct": true
+    }
+  ]
+}
