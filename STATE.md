@@ -1,0 +1,2 @@
+# Stav 2026-12-17
+AU-E0001 provedeno, kritéria splněna; bez nezávislé replikace. Další krok AU-E0002: test identifikovatelnosti pravidel při nejednoznačných tréninkových datech a kontrola schopnosti odmítnout nedoloženou predikci. Google Drive neověřen, nepoužit.
