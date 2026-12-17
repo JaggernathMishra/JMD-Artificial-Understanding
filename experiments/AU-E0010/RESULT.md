@@ -1,0 +1,3 @@
+# AU-E0010
+User supplied response from separate chat; model/version unknown, no tools/key access self-reported, isolation not independently verified. {"n":24,"composition":12,"counterfactual":12,"brier":0.00010000000000000022,"errors":[],"baseline":0}
+Success criterion evaluated against frozen key. Confidence Brier is binary correctness, not multiclass. Arithmetic pilot only; post-intervention examples permit extrapolation. Next: stronger baseline and tasks separating extrapolation from intervention.
