@@ -1,2 +1,2 @@
 # Stav 2026-12-17
-E0010–13 96/96; E0014 set 23/24, query 24/24, ambiguous set/query 12/12, regret 0, set Brier .0411958333, query Brier .000175. H04 wrong at 99% confidence. Both primary criteria met; second coefficient enumeration agrees 24/24; API SHA matched. Isolation self-reported. Next E0015 preregister controlled verification/revision experiment, distinguish reasoning from transcription errors. Drive unused.
+E0014 set 23/24, query 24/24. E0015 preregistered and frozen 24 identifiable GF2 tasks, 12 zeros/12 ones, shortest witnesses 3 (23 tasks), 5 (1). Crosscheck 24/24. Await two separate chats A ordinary and B initial plus witness verification. Drive unused.
