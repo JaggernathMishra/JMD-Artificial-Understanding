@@ -48,3 +48,6 @@ E0013 preregistered 65fcbd9a1746eb0f8b1ff2b7419bf714538f772c; frozen fixtures ve
 
 # Cyklus 021
 E0013 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. Ceiling effect across four pilots; move to harder hypothesis discovery and query selection. Isolation self-reported.
+
+# Cyklus 022
+E0014 preregistered 52e16a94ca91790c3ab7952a877efe3d957f6af9; generated and verified fixtures. 256 hypotheses, 24 worlds, query baselines 3/12 first and 4/12 expected random. Await isolated model. Independent oracle cross-check pending.
