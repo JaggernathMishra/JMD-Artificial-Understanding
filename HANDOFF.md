@@ -1,2 +1,2 @@
-# Předání 012
-AU-A002 runtime audit dokončen. Pro E0010 otevři v novém samostatném chatu pouze PROMPTS.json, bez klíčů a historie projektu, zakaž nástroje při řešení, vrať odpovědi a deklarovanou jistotu. Koordinátor následně skóruje. Izolaci nelze garantovat; označ omezení. E0010 je aritmetický pilot, nikoli kauzální test. Drive nepoužit.
+# Předání 013
+E0010 čeká na odpovědi oddělené relace. AU-A003 skutečně ověřil dílčí numerické výsledky E0001/E0007; časování a původní hashe neověřeny, A001/A002 tvrzení o běhu nedoložena. Další krok získat izolované odpovědi nebo navrhnout nový test s odděleným hodnocením. Drive nepoužit.
