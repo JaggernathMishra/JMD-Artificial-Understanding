@@ -42,3 +42,6 @@ E0012 preregistered 3b39cb0590e1ccfb20a8be8e561c5a3e38af33c1; fixtures frozen an
 
 # Cyklus 019
 E0012 24/24, all classes 8/8, Brier 0, false certainty 0, API SHA matched. Ceiling effect, survivor-count shortcut, isolation self-reported. Next E0013 equal survivor counts.
+
+# Cyklus 020
+E0013 preregistered 65fcbd9a1746eb0f8b1ff2b7419bf714538f772c; frozen fixtures verified. Equal survivor counts, baseline 8/24 count-only, 16/24 first, oracle 24/24. Await model.
