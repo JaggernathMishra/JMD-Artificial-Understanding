@@ -1,0 +1,2 @@
+# AU-E0009
+Exact factorial sensitivity: truth and assumed mass on narrow masks [0,5,10,15] each .25,.75,.95; truth and assumed independent observation noise each .01,.1,.3. Observe bits 0..2, predict bit 3. Enumerate 16 truths × 8 noise masks per condition. Brier, natural log loss, coverage and conditional error at .7,.9,.95. Compare matched parameters against all mismatches; hypothesis matched minimizes proper scores (ties allowed), at least one mismatch worsens Brier and increases confident errors. No LLM; finite known class. Record all 81 conditions.
