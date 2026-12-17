@@ -1,2 +1,2 @@
-# Předání 023
-E0014 scored and verified; H04 only error, answer [0] vs [1], confidence 99%. Query optimal all. Next inspect H04 structure and preregister fresh matched tasks comparing unaided answer vs explicit independent verification, with controls and no answer leakage. Do not infer cause from one error. Earlier runtime audit claims insufficiently evidenced. Drive unused.
+# Předání 024
+E0015 ready. Score A and B against frozen KEYS.json; paired final accuracy, corrected/introduced errors, B initial/final, Brier and witness validity. Same model, extra reasoning budget confounded, isolation self-reported. Earlier runtime audit claims insufficiently evidenced. Drive unused.
